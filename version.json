@@ -1,13 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "size": 7154280,
+  "versionCode": 7,
+  "versionName": "1.6",
+  "size": 7158376,
   "publishedAt": "2026-12-19",
-  "notes": "暖色纸感主题可读性修复：标记笔工具条（提示语/画笔/荧光笔/划词/粗细/完成）重新配色，清晰可读\n纸感下整体文字加深——题签、统计、选项变淡、题目信息、快捷键、记忆卡、模拟考条与小结、朗读条、薄弱诊断同步适配\n配色菜单、字号面板在纸感下不再出现浅灰白字看不清",
-  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
+  "notes": "新增「相似题干成组」「相似答案成组」：题干文字很像、或正确答案很像的题会自动排在一起练（在「更多 → 练习工具」里切换，与同类成组互斥）\n手机端界面精修：模式胶囊/顶栏/题卡/底部操作条/更多抽屉跟随主题配色（玻璃=青紫渐变、纸感=暖棕、炭灰=银灰），更有质感",
+  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
   "apkUrls": [
-    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
-    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
-    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk"
+    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
+    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
+    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk"
   ]
 }
