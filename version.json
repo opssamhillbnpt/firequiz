@@ -1,13 +1,13 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "size": 7154280,
   "publishedAt": "2026-12-19",
-  "notes": "手机端再精简：去掉「AI 先讲一遍」按钮、去掉底部上一题/下一题键（改为左右滑动或点答题卡切题）、去掉阅读宽度选项（只留字号）\n答题卡题号圆点放大一倍更好点",
-  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.4/firequiz.apk",
+  "notes": "暖色纸感主题可读性修复：标记笔工具条（提示语/画笔/荧光笔/划词/粗细/完成）重新配色，清晰可读\n纸感下整体文字加深——题签、统计、选项变淡、题目信息、快捷键、记忆卡、模拟考条与小结、朗读条、薄弱诊断同步适配\n配色菜单、字号面板在纸感下不再出现浅灰白字看不清",
+  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
   "apkUrls": [
-    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.4/firequiz.apk",
-    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.4/firequiz.apk",
-    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.4/firequiz.apk"
+    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
+    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk",
+    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.5/firequiz.apk"
   ]
 }
