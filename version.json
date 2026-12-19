@@ -1,13 +1,13 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "size": 7150184,
+  "versionCode": 3,
+  "versionName": "1.2",
+  "size": 7154280,
   "publishedAt": "2026-12-19",
-  "notes": "手机端界面精简：顶部压缩，首屏直接看到题目\n新增 App 内检查更新（更多 → 检查更新），启动时也会自动检测\n筛选面板、答题卡支持返回键先收起",
-  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.1/firequiz.apk",
+  "notes": "手机端界面重做：一屏一题，顶栏只留图标\n更多功能改为底部抽屉（含背题模式 / 记忆卡）\n底部操作条固定可见不再跑到屏外\n搜索框内按 Esc 也能收起筛选面板",
+  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.2/firequiz.apk",
   "apkUrls": [
-    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.1/firequiz.apk",
-    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.1/firequiz.apk",
-    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.1/firequiz.apk"
+    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.2/firequiz.apk",
+    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.2/firequiz.apk",
+    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.2/firequiz.apk"
   ]
 }
