@@ -1,13 +1,14 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "size": 7158376,
+  "sha256": "d2445c47d3e6f02eb110334823df85c46c997828d16785831ac548de099479af",
   "publishedAt": "2026-12-19",
-  "notes": "新增「相似题干成组」「相似答案成组」：题干文字很像、或正确答案很像的题会自动排在一起练（在「更多 → 练习工具」里切换，与同类成组互斥）\n手机端界面精修：模式胶囊/顶栏/题卡/底部操作条/更多抽屉跟随主题配色（玻璃=青紫渐变、纸感=暖棕、炭灰=银灰），更有质感",
-  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
+  "notes": "安全加固：App 内「检查更新」下载的 APK 增加 SHA-256 校验（与 version.json 公布值不一致就不安装，镜像被替换/文件损坏都会自动换源重试）\nWebView 收紧 file:// 跨源访问（关闭 setAllowUniversalAccessFromFileURLs / setAllowFileAccessFromFileURLs，仅保留读取 assets 本地页面）\n代码整理：19 处 Ruff 安全自动修复（未改功能），题库 1217 题与界面不变",
+  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
   "apkUrls": [
-    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
-    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk",
-    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.6/firequiz.apk"
+    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
+    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
+    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk"
   ]
 }
