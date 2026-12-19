@@ -1,14 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "size": 7158376,
-  "sha256": "d2445c47d3e6f02eb110334823df85c46c997828d16785831ac548de099479af",
+  "versionCode": 9,
+  "versionName": "1.8",
+  "size": 3664565,
+  "sha256": "37425fed8e48b3a7882b138fd7636a681f3e0d9b2a6059b648711744096d3d48",
   "publishedAt": "2026-12-19",
-  "notes": "安全加固：App 内「检查更新」下载的 APK 增加 SHA-256 校验（与 version.json 公布值不一致就不安装，镜像被替换/文件损坏都会自动换源重试）\nWebView 收紧 file:// 跨源访问（关闭 setAllowUniversalAccessFromFileURLs / setAllowFileAccessFromFileURLs，仅保留读取 assets 本地页面）\n代码整理：19 处 Ruff 安全自动修复（未改功能），题库 1217 题与界面不变",
-  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
+  "notes": "图鉴 77 张图片转为 WebP（quality 80，原分辨率），APK 体积从 7.16MB 降到 3.66MB\n关闭明文流量（仅允许 https 更新源）\n清理 quiz.html 冗余字段（非原图题不再写 source_image）\nRuff 静态检查精修（S110/F841/PLW1510 共 25 处）\n界面、题目与答题逻辑不变",
+  "apkUrl": "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.8/firequiz.apk",
   "apkUrls": [
-    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
-    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk",
-    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.7/firequiz.apk"
+    "https://github.com/opssamhillbnpt/firequiz/releases/download/v1.8/firequiz.apk",
+    "https://gh-proxy.com/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.8/firequiz.apk",
+    "https://ghproxy.net/https://github.com/opssamhillbnpt/firequiz/releases/download/v1.8/firequiz.apk"
   ]
 }
